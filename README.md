@@ -2,7 +2,7 @@
 
 Java-based QA Automation starter repo (**UI + BDD + API**) designed for a junior QA portfolio, with reproducible local runs and a CI-ready structure.
 
-> Spanish version: **README.es.md**
+**English** | [Español](README.es.md)
 
 ---
 
