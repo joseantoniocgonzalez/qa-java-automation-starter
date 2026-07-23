@@ -2,7 +2,7 @@
 
 Repositorio base de **automatización QA en Java** (**UI + BDD + API**) pensado como proyecto de portafolio Junior QA, con estructura reproducible para ejecución local y lista para CI.
 
-> Versión en inglés: **README.md**
+[English](README.md) | **Español**
 
 ---
 
